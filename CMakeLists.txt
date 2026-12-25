@@ -43,8 +43,6 @@ add_qtc_plugin(FormStylePreview
     QtCreator::ExtensionSystem
     QtCreator::Utils
     SOURCES
-    .github/workflows/build_cmake.yml
-    .github/workflows/README.md
     README.md
     formstylepreview.cpp
     formstylepreviewconstants.h

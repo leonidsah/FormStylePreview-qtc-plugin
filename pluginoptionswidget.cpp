@@ -55,7 +55,7 @@ PluginSettings::PluginSettings()
                 Row { stylesheetPath },
                 st
             }
-        }, Row {statusLabel, statusValue, st}, hr, hintLabel1, hintLabel2, st};
+        }, Row {statusLabel, statusValue, st}, hr, hintLabel, st};
     });
     readSettings();
     bool savedOption = setStylesheetManually.value() == 0;

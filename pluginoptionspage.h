@@ -23,10 +23,7 @@ public:
     FilePathAspect stylesheetPath;
     BoolAspect disablePlugin;
     QLabel statusLabel{"Last apply status:"}, statusValue;
-    QLabel hintLabel1{"Hint: Use <i>Ctrl+Alt+Meta+A</i> or close & reopen current form editor to reapply stylesheet."};
-    QLabel hintLabel2
-        {"<b>Note:</b> While plugin is enabled, widget's 'stylesheet' property temporarily appears changed in 'Property editor' view.\n"
-         "These changes do not persist in target .ui file, though changing it while plugin is enabled is untested."};
+    QLabel hintLabel{"Hint: Use <i>Ctrl+Alt+Meta+A</i> or close & reopen current form editor to reapply stylesheet."};
 
 
 private:
