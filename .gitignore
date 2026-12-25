@@ -1,0 +1,4 @@
+build/
+dummyUIProject/
+.qtcreator/
+resources/*.psd

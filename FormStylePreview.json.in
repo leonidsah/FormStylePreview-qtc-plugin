@@ -1,0 +1,14 @@
+{
+    "Id" : "formstylepreview",
+    "Name" : "FormStylePreview",
+    "Version" : "1.0.1",
+    "CompatVersion" : "1.0.0",
+    "Vendor" : "leonidsah",
+    "VendorId" : "leonidsah",
+    "Copyright" : "'Use for free bro'",
+    "License" : "Unlicense",
+    "Description" : "Enable stylsheet preview when editing .ui forms",
+    "Url" : "-",
+    "DocumentationUrl" : "",
+    ${IDE_PLUGIN_DEPENDENCIES}
+}
